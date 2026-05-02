@@ -67,6 +67,7 @@ object CombustibleManager {
         }
     }
 
+
     fun ultimoPrecio(context: Context, tipo: String): RegistroCombustible? =
         leerTodos(context).firstOrNull { it.tipo == tipo }
 }
